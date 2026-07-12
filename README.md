@@ -35,7 +35,7 @@ Basic-Encryption-Decryption/
     └── decryption.png
 🚀 Getting Started
 1️⃣ Clone the Repository
-git clone https://github.com/your-username/Basic-Encryption-Decryption.git
+git clone https://github.com/hamzayali4/Basic-Encryption-Decryption.git
 2️⃣ Navigate to the Project Folder
 cd Basic-Encryption-Decryption
 3️⃣ Run the Program
